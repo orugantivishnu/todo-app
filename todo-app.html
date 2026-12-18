@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small to-do list app built with JavaScript">
+  <title>To-do List</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="todo-app.css">
+</head>
+<body>
+  <main class="app">
+    <h1>To-do list</h1>
+
+    <form id="task-form">
+      <label for="task-input" class="visually-hidden">New task</label>
+      <input id="task-input" type="text" placeholder="Add a task" autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <p id="count" aria-live="polite"></p>
+    <ul id="task-list"></ul>
+    <p id="empty" hidden>No tasks yet. Add your first one above.</p>
+  </main>
+
+  <script src="todo-app.js" defer></script>
+</body>
+</html>
